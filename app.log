@@ -1,0 +1,64 @@
+2026-12-25 08:07:04,377 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:04,377 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:04,401 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:04,402 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:05,733 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:05,734 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:05,823 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:05,823 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:07,228 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:07,228 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:07,430 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:07,430 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:08,798 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:08,798 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:08,798 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:08,798 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:10,693 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:10,693 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:10,730 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:10,730 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:13,559 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:13,560 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:13,776 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:13,776 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'db:3306' (111)
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:18,113 ERROR: Veritabanı başlatılırken hata oluştu: (mysql.connector.errors.DatabaseError) 1684 (HY000): Table 'car_rental'.'araba' was skipped since its definition is being modified by concurrent DDL statement
+[SQL: DESCRIBE `car_rental`.`araba`]
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:18,113 ERROR: Uygulama oluşturulurken hata oluştu: (mysql.connector.errors.DatabaseError) 1684 (HY000): Table 'car_rental'.'araba' was skipped since its definition is being modified by concurrent DDL statement
+[SQL: DESCRIBE `car_rental`.`araba`]
+(Background on this error at: https://sqlalche.me/e/21/4xp6)
+2026-12-25 08:07:18,216 INFO: Veritabanı tabloları kontrol edildi/oluşturuldu.
+2026-12-25 08:07:18,579 INFO: Admin kullanıcısı oluşturuldu.
+2026-12-25 08:07:18,594 INFO: Örnek araçlar başarıyla eklendi.
+2026-12-25 08:07:18,594 INFO: Örnek araçlar eklendi.
+2026-12-25 08:07:18,594 INFO: Veritabanı başlatma işlemi tamamlandı.
+2026-12-25 08:07:25,963 INFO: Veritabanı tabloları kontrol edildi/oluşturuldu.
+2026-12-25 08:07:25,980 INFO: Veritabanı başlatma işlemi tamamlandı.
+2026-12-25 08:07:26,016 INFO: Veritabanı tabloları kontrol edildi/oluşturuldu.
+2026-12-25 08:07:26,033 INFO: Veritabanı başlatma işlemi tamamlandı.
+2026-12-25 08:07:42,644 INFO: Ana sayfa yüklendi. 5 araç bulundu.
